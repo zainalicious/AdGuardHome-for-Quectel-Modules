@@ -22,7 +22,7 @@ dns:
   ratelimit_whitelist: []
   refuse_any: true
   upstream_dns:
-    - tls://one.one.one.one
+    - tls://dns.cloudflare-dns.com
   upstream_dns_file: ""
   bootstrap_dns:
     - 1.1.1.1
