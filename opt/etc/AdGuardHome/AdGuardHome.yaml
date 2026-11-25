@@ -22,7 +22,7 @@ dns:
   ratelimit_whitelist: []
   refuse_any: true
   upstream_dns:
-    - tls://dns.cloudflare-dns.com
+    - tls://one.one.one.one
   upstream_dns_file: ""
   bootstrap_dns:
     - 1.1.1.1
@@ -30,8 +30,10 @@ dns:
     - 2606:4700:4700::1111
     - 2606:4700:4700::1001
   fallback_dns:
-    - tls://1.1.1.1:853
-    - tls://1.1.1.1:853
+    - tls://2606:4700:4700::1111
+    - tls://2606:4700:4700::1001
+    - tls://1.1.1.1
+    - tls://1.1.1.1
   upstream_mode: load_balance
   fastest_timeout: 1s
   allowed_clients: []
@@ -66,8 +68,9 @@ dns:
   private_networks: []
   use_private_ptr_resolvers: true
   local_ptr_upstreams: []
-  use_dns64: false
-  dns64_prefixes: []
+  use_dns64: true
+  dns64_prefixes:
+    - 64:ff9b::/96
   serve_http3: false
   use_http3_upstreams: false
   serve_plain_dns: true
