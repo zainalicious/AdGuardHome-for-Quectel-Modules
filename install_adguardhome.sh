@@ -27,7 +27,7 @@ echo "[3/5] Konfigurasi Crontab..."
 # hapus duplikat watch_agh jika ada
 sed -i '/watch_agh.sh/d' /opt/etc/crontab 2>/dev/null || true
 # menambahkan cron job watch_agh.sh
-printf "* * * * * root /usrdata/scripts/watch_agh.sh\n" >> /opt/etc/crontab
+printf "* * * * * root /usrdata/scripts/watch_agh.sh\n\n" >> /opt/etc/crontab
 /opt/etc/init.d/S10cron start
 
 echo "[4/5] Konfigurasi dnsmasq..."
