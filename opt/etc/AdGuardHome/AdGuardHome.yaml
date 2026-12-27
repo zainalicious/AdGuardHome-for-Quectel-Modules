@@ -67,9 +67,8 @@ dns:
   private_networks: []
   use_private_ptr_resolvers: true
   local_ptr_upstreams: []
-  use_dns64: true
-  dns64_prefixes:
-    - 64:ff9b::/96
+  use_dns64: false
+  dns64_prefixes: []
   serve_http3: false
   use_http3_upstreams: false
   serve_plain_dns: true
