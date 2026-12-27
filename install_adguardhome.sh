@@ -8,7 +8,7 @@ set -e
 echo "[1/5] Install AdGuardHome dari Entware..."
 opkg update
 opkg install cron
-opkg install adguardhome-go_nohf
+opkg install adguardhome-go
 
 echo "[2/5] Download file dari repo..."
 mkdir -p /opt/etc/AdGuardHome
