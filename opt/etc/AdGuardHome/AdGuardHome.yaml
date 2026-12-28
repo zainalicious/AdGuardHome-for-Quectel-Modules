@@ -35,9 +35,9 @@ dns:
     - https://9.9.9.9/dns-query
     - https://[2620:fe::fe]/dns-query
     - tls://1.1.1.1
-    - tls://2606:4700:4700::1111
+    - tls://[2606:4700:4700::1111]
     - tls://9.9.9.9
-    - tls://2620:fe::fe  
+    - tls://[2620:fe::fe]
   upstream_mode: load_balance
   fastest_timeout: 1s
   allowed_clients: []
