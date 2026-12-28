@@ -31,7 +31,7 @@ printf "* * * * * root /usrdata/scripts/watch_agh.sh\n\n" >> /opt/etc/crontab
 /opt/etc/init.d/S10cron start
 
 echo "[4/5] Konfigurasi dnsmasq..."
-CONF=/etc/dnsmasq.conf
+CONF=/etc/data/dnsmasq.conf
 # hapus baris lama jika ada
 sed -i '/^bind-interfaces$/d' "$CONF"
 sed -i '/^except-interface=lo$/d' "$CONF"
