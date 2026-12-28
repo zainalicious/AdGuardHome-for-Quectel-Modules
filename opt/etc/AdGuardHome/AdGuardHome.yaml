@@ -31,9 +31,9 @@ dns:
     - 2001:4860:4860::8844
   fallback_dns:
     - https://1.1.1.1/dns-query
-    - https://[2606:4700:4700::1111]/dns-query
+    - https://[2606:4700:4700::1111]:443/dns-query
     - https://9.9.9.9/dns-query
-    - https://[2620:fe::fe]/dns-query
+    - https://[2620:fe::fe]:443/dns-query
     - tls://1.1.1.1
     - tls://[2606:4700:4700::1111]
     - tls://9.9.9.9
