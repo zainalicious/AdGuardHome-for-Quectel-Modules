@@ -21,18 +21,19 @@ dns:
   ratelimit_whitelist: []
   refuse_any: true
   upstream_dns:
-    - tls://one.one.one.one
+    - https://dns.google/dns-query
+    - tls://dns.google
   upstream_dns_file: ""
   bootstrap_dns:
-    - 1.1.1.1
-    - 1.0.0.1
-    - 2606:4700:4700::1111
-    - 2606:4700:4700::1001
+    - 8.8.8.8
+    - 8.8.4.4
+    - 2001:4860:4860::8888
+    - 2001:4860:4860::8844
   fallback_dns:
+    - tls://1.1.1.1
+    - tls://1.0.0.1
     - tls://2606:4700:4700::1111
     - tls://2606:4700:4700::1001
-    - tls://1.1.1.1
-    - tls://1.1.1.1
   upstream_mode: load_balance
   fastest_timeout: 1s
   allowed_clients: []
